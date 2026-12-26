@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Markanın ana sayfasına bağlantı</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
@@ -28,22 +27,22 @@
     <value>Test amaçlı bir sahte sayı.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Kullanıcı Adını Ayarlamaya İzin Ver</value>
+    <value>Kullanıcının Takma Adını Değiştirmesine İzin Ver</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Kullanıcıların profil yönetimi sayfasında takma isimlerini ayarlamasına izin ver.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Marka Ana Sayfa URL&apos;si</value>
+    <value>Marka Ana Sayfa URL'si</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Marka Adı</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Yanlış Seçim</value>
+    <value>Test Seçeneği</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Yanlış Numara</value>
+    <value>Test Sayısı</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP Numarası</value>
@@ -55,16 +54,15 @@
     <value>Proje Adı</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Çin ana karasında kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
+    <value>Çin ana karasındaki kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Footer&apos;da gösterilen marka adı.</value>
+    <value>Footer'da gösterilen marka adı.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Projenin logosu navbar ve footer&apos;da gösterilir. jpg, png, svg desteklenir.</value>
+    <value>Projenin logosu navbar ve footer'da gösterilir. jpg, png, svg desteklenir.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontende görüntülenen proje adı.</value>
+    <value>Frontend'de görüntülenen proje adı.</value>
   </data>
-
 </root>

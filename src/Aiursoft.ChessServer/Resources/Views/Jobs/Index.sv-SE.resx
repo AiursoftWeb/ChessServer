@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Åtgärder</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>Avbruten</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Skapar testjobb i olika köer (15-30s sömn, 10% felrate). Jobb i olika köer körs parallellt.</value>
+    <value>Skapar testjobb i olika köer (15–30 s paus, 10 % felfrekvens). Jobb i olika köer körs parallellt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Misslyckat</value>
@@ -46,7 +45,7 @@
     <value>Senast körd</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Övervaka och hantera bakgrundsjobbsköldar och deras utförandestatus.</value>
+    <value>Övervaka och hantera köer för bakgrundsjobb och deras körningsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Övervaka och hantera köer för bakgrundsuppgifter. Starta vilken registrerad uppgift som helst manuellt eller låt schemaläggaren köra den automatiskt.</value>
@@ -79,10 +78,10 @@
     <value>Kö</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Queue Name</value>
+    <value>Könamn</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>köad vid</value>
+    <value>Köad kl.</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Senaste körhistorik</value>
@@ -102,5 +101,4 @@
   <data name="last hour" xml:space="preserve">
     <value>senaste timmen</value>
   </data>
-
 </root>

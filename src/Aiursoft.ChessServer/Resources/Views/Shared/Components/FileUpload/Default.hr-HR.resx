@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Drag and drop a file here or click" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Drag and drop a file here or click" xml:space="preserve">
     <value>Povucite i ispustite datoteku ovdje ili kliknite</value>
   </data>
   <data name="Drag and drop or click to replace" xml:space="preserve">
@@ -40,16 +39,15 @@
     <value>Format slike nije dopušten (samo {{ value }}).</value>
   </data>
   <data name="The image height is too big ({{ value }}px max)." xml:space="preserve">
-    <value>Visina slike je prevelika (maks. {{ value }}px).</value>
+    <value>Visina slike je prevelika ({{ value }}px max).</value>
   </data>
   <data name="The image height is too small ({{ value }}px min)." xml:space="preserve">
-    <value>Visina slike je prevelika ({{ value }}px min).</value>
+    <value>Visina slike je premala ({{ value }}px min).</value>
   </data>
   <data name="The image width is too big ({{ value }}px max)." xml:space="preserve">
-    <value>Širina slike je prevelika ({{ value }}px maks).</value>
+    <value>Širina slike je prevelika (maks. {{ value }} px).</value>
   </data>
   <data name="The image width is too small ({{ value }}px min)." xml:space="preserve">
-    <value>Širina slike je pre mala (min. {{ value }} px).</value>
+    <value>Širina slike je premala ({{ value }}px min).</value>
   </data>
-
 </root>

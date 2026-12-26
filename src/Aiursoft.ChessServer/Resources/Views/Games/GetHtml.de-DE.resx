@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="A draw cannot be offered now." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A draw cannot be offered now." xml:space="preserve">
     <value>Ein Remis kann derzeit nicht angeboten werden.</value>
   </data>
   <data name="Abort game" xml:space="preserve">
@@ -64,7 +63,7 @@
     <value>Computer denkt nach …</value>
   </data>
   <data name="Confirm resignation" xml:space="preserve">
-    <value>Rücktritt bestätigen</value>
+    <value>Aufgabe bestätigen</value>
   </data>
   <data name="Confirming your move…" xml:space="preserve">
     <value>Bestätigung deines Zugs …</value>
@@ -124,7 +123,7 @@
     <value>Das Spiel endete, weil beide Spieler die Partie verlassen haben.</value>
   </data>
   <data name="Game ended by abandonment" xml:space="preserve">
-    <value>Partie durch Aufgabe beendet</value>
+    <value>Partie durch Spielabbruch beendet</value>
   </data>
   <data name="Game finished. Download the PGN to keep it; guest games are not saved to a personal history." xml:space="preserve">
     <value>Spiel beendet. Lade die PGN-Datei herunter, um sie zu speichern. Partien von Gästen werden nicht im persönlichen Verlauf gespeichert.</value>
@@ -342,5 +341,4 @@
   <data name="{0} wins" xml:space="preserve">
     <value>{0} gewinnt</value>
   </data>
-
 </root>

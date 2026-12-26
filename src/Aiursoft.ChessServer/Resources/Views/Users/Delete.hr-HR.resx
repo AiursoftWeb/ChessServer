@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Are you sure?" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Are you sure?" xml:space="preserve">
     <value>Jeste li sigurni?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -37,10 +36,10 @@
     <value>Ime</value>
   </data>
   <data name="This action is irreversible. You are about to permanently delete the following user and all their associated data:" xml:space="preserve">
-    <value>Ova radnja je nepovratna. Upravo ćete trajno izbrisati sljedećeg korisnika i sve njegove povezane podatke:</value>
+    <value>Ova radnja je nepovratna. Upravo ćete trajno obrisati sljedećeg korisnika i sve njegove povezane podatke:</value>
   </data>
   <data name="This user account is managed by an OpenID Connect (OIDC) provider. Deleting the user here will only remove their access and data from this application. The account will still exist on your OIDC provider and may reappear after the next sync or if the user logs in again. To permanently delete this user, you must remove them from your OIDC provider." xml:space="preserve">
-    <value>Ovaj korisnički račun upravlja OpenID Connect (OIDC) pružatelj. Brisanje korisnika ovdje uklonit će samo njegov pristup i podatke iz ove aplikacije. Račun će i dalje postojati na vašem OIDC pružatelju i može se ponovno pojaviti nakon sljedećeg usklađivanja ili ako se korisnik ponovno prijava. Da biste trajno obrisali ovog korisnika, morate ga ukloniti s vašeg OIDC pružatelja.</value>
+    <value>Ovim korisničkim računom upravlja OpenID Connect (OIDC) pružatelj. Brisanje korisnika ovdje uklonit će samo njegov pristup i podatke iz ove aplikacije. Račun će i dalje postojati na vašem OIDC pružatelju i može se ponovno pojaviti nakon sljedeće sinkronizacije ili ako se korisnik ponovno prijavi. Da biste trajno izbrisali ovog korisnika, morate ga ukloniti s vašeg OIDC pružatelja.</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Korisničko ime</value>
@@ -51,5 +50,4 @@
   <data name="Yes, delete this user" xml:space="preserve">
     <value>Da, obrišite ovog korisnika</value>
   </data>
-
 </root>

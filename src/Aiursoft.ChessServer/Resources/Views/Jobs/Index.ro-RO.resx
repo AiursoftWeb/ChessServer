@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Acțiuni</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>Anulat</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Creează sarcini de test în cozi diferite (somn de 15-30 secunde, rată de eșec de 10%). Sarcinile din cozi diferite se execută în paralel.</value>
+    <value>Creează sarcini de test în cozi diferite (pauză de 15-30s, rată de eșec de 10%). Sarcinile din cozi diferite se execută în paralel.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Eșuat</value>
@@ -46,10 +45,10 @@
     <value>Ultimele execuții</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Monitorizați și gestionați coziile de sarcini în fundal și starea de execuție a acestora.</value>
+    <value>Monitorizați și gestionați cozile de sarcini în fundal și starea de execuție a acestora.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitor și gestionați cozile de job-uri din fundal. Declanșați manual orice job înregistrat sau lăsați programatorul să îl execute automat.</value>
+    <value>Monitorizați și gestionați cozile de job-uri din fundal. Declanșați manual orice job înregistrat sau lăsați programatorul să îl execute automat.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Nu s-a executat niciodată</value>
@@ -88,7 +87,7 @@
     <value>Istoricul recent al execuțiilor</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
-    <value>Lucrări înregistrate</value>
+    <value>Sarcini înregistrate</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Stare</value>
@@ -102,5 +101,4 @@
   <data name="last hour" xml:space="preserve">
     <value>ultima oră</value>
   </data>
-
 </root>

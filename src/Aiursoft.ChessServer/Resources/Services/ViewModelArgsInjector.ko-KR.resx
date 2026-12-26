@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Access Denied" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access Denied" xml:space="preserve">
     <value>액세스 거부됨</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
@@ -67,7 +66,7 @@
     <value>사용자 생성</value>
   </data>
   <data name="Create a challenge" xml:space="preserve">
-    <value>도전 과제 만들기</value>
+    <value>대국 신청 만들기</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
     <value>대시보드</value>
@@ -112,7 +111,7 @@
     <value>내부 서버 오류</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>잠금 해제</value>
+    <value>계정 잠금</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>로그인</value>
@@ -166,7 +165,7 @@
     <value>설정</value>
   </data>
   <data name="Sign in to save your games and replay them later." xml:space="preserve">
-    <value>로그인하면 게임을 저장하고 나중에 다시 플레이할 수 있습니다.</value>
+    <value>로그인하면 게임을 저장하고 나중에 다시 볼 수 있습니다.</value>
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>로그아웃</value>
@@ -189,5 +188,4 @@
   <data name="Users" xml:space="preserve">
     <value>사용자</value>
   </data>
-
 </root>

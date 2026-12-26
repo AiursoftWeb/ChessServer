@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="A draw cannot be offered now." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A draw cannot be offered now." xml:space="preserve">
     <value>目前無法提出和棋。</value>
   </data>
   <data name="Abort game" xml:space="preserve">
@@ -115,7 +114,7 @@
     <value>匯出 PGN</value>
   </data>
   <data name="Finish this game before requesting a rematch." xml:space="preserve">
-    <value>請先結束這場對局，再提出 rematch 申請。</value>
+    <value>請先結束這場對局，再提出再賽要求。</value>
   </data>
   <data name="Game aborted before any move" xml:space="preserve">
     <value>尚未進行任何棋步，對局已中止</value>
@@ -241,7 +240,7 @@
     <value>逼和</value>
   </data>
   <data name="Take back" xml:space="preserve">
-    <value>收回</value>
+    <value>悔棋</value>
   </data>
   <data name="Take back your last move and the computer reply? The position and clocks will be restored." xml:space="preserve">
     <value>要悔棋，撤回你上一步棋和電腦的回應嗎？棋盤局面和計時器都會還原。</value>
@@ -265,7 +264,7 @@
     <value>模型閘道拒絕了此請求。已停止自動重試。請選擇其他模型，或請管理員檢查其設定。</value>
   </data>
   <data name="The model service failed after three attempts. Automatic retries have stopped. The host can retry the move." xml:space="preserve">
-    <value>模型服務嘗試三次後仍失敗。已停止自動重試。主持人可以重試這一步。</value>
+    <value>模型服務嘗試三次後仍失敗。已停止自動重試。房主可以重試這步棋。</value>
   </data>
   <data name="The position changed. Your board has been synchronized." xml:space="preserve">
     <value>棋局已變更，棋盤已同步。</value>
@@ -307,7 +306,7 @@
     <value>白方</value>
   </data>
   <data name="You are playing Black." xml:space="preserve">
-    <value>您執白棋。</value>
+    <value>您執黑棋。</value>
   </data>
   <data name="You are playing White." xml:space="preserve">
     <value>您執白棋。</value>
@@ -337,10 +336,9 @@
     <value>{0} 正被將軍</value>
   </data>
   <data name="{0} to move" xml:space="preserve">
-    <value>輪到 {0} 移動</value>
+    <value>輪到 {0} 走棋</value>
   </data>
   <data name="{0} wins" xml:space="preserve">
     <value>{0} 獲勝</value>
   </data>
-
 </root>

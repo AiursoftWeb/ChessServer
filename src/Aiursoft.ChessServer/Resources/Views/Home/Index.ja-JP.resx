@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>長時間実行タスク（メールやAIなど）に対する「Fire-and-forget」サポート。キュー管理、並列処理、キャンセルを備えたGUIを備えています。</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
@@ -43,7 +42,7 @@
     <value>AI 駆動翻訳</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
-    <value>AIで読み取り可能な</value>
+    <value>AIで読み取り可能</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AIによる翻訳</value>
@@ -60,7 +59,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Templateは、エンタープライズプロジェクトにおける私たちの確固たる選択です！開発者のために構築されており、軽量でありながら強力です。認証やユーザー管理に関する定型コードをすべて省略できます。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -106,7 +105,7 @@
     <value>AIによる自動翻訳で28言語に対応し、グローバルな展開を実現します。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>28か国語への自動的、AI駆動型の翻訳。</value>
+    <value>AIによる28言語への自動翻訳。</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Docker Swarm または Kubernetes クラスタに自動的にデプロイする。</value>
@@ -127,10 +126,10 @@
     <value>一度構築すれば、どこでも実行可能。完全にコンテナ化されたアーキテクチャ。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>次の大きなプロジェクトを構築しよう、</value>
+    <value>次の大きなプロジェクトを構築しましょう、</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>品質を気にするエンジニアのために設計されています。</value>
+    <value>品質を重視するエンジニアのために構築されています。</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template で構築</value>
@@ -250,10 +249,10 @@
     <value>バックグラウンドタスクのダッシュボード</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Day 1 コンプライアンス &amp; セキュリティ。</value>
+    <value>初日からのコンプライアンスとセキュリティ。</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Day 1 Ready</value>
+    <value>初日から利用可能</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Authentikとの深い統合テスト。Oktaと互換性あり。</value>
@@ -276,7 +275,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOpsネイティブ</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>開発はUTCで行うだけで、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -316,7 +315,7 @@
     <value>強制された品質ゲート</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>エンタープライズ C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>エンタープライズ機能</value>
@@ -367,7 +366,7 @@
     <value>公開対局の進行をリアルタイムで追いかけましょう。観戦者は盤面を変更せずに対局を観戦できます。</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect at Aiursoft</value>
+    <value>Aiursoft 創設者 兼 アーキテクト</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>フレームワーク vs ソリューション</value>
@@ -444,7 +443,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>以下に、お探しの回答の一部をご紹介します。</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>コミュニティの開発者からの声をご紹介します。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -462,7 +461,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>アプリケーションをデプロイするにはどうすればよいですか？</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>私は、毎回新しいエンタープライズプロジェクトで同じAuth、Log、およびCI/CDパイプラインを設定するのにうんざりしていたため、Aiursoft Templateを作成しました。これは単なるテンプレートではなく、高並行性の本番環境で数年間積み重ねてきたベストプラクティスの結晶です。これにより、私のチームは退屈な設定作業をスキップして、いきなりビジネスロジックに集中できます。</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -553,7 +552,7 @@
     <value>音楽ツール</value>
   </data>
   <data name="Needs CASL or similar" xml:space="preserve">
-    <value>CASL などの必要</value>
+    <value>CASL などが必要</value>
   </data>
   <data name="Needs Celery + Flower" xml:space="preserve">
     <value>Celery と Flower が必要です</value>
@@ -574,7 +573,7 @@
     <value>Passport または同等のものが必要</value>
   </data>
   <data name="Needs Spatie or similar" xml:space="preserve">
-    <value>Spatie などの必要なし</value>
+    <value>Spatie などが必要</value>
   </data>
   <data name="Needs Spring Security config" xml:space="preserve">
     <value>Spring Security の設定が必要です</value>
@@ -703,7 +702,7 @@
     <value>あらゆるOpenID Connectプロバイダーとシームレスに統合し、自動的なロール同期を実現します。</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>自信を持ってシフト</value>
+    <value>自信を持って移行</value>
   </data>
   <data name="Sign in with your organization account to play." xml:space="preserve">
     <value>プレイするには、組織のアカウントでサインインしてください。</value>
@@ -717,32 +716,32 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>スマートな設定オーバーライド</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に合わせて調整されるスマートなダークモード</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に自動的に適応するスマートダークモード。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>標準 OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>標準実装。コンパイルなしでプロバイダを切り替えられます。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>価値を迅速に提供し始めましょう。</value>
+    <value>価値の提供を始めましょう。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>1つの &apos;docker run&apos; コマンドで開始します。</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>1つの 'docker run' コマンドで開始します。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>設定不要で起動します</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>ボイラープレートのコーディングをやめよう。</value>
+    <value>ボイラープレートのコーディングはやめましょう。</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>厳格なLintルール</value>
@@ -789,8 +788,8 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>哲学</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>決定的な、実戦で検証された .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、あなたはそれらを心配する必要がありません。</value>
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+    <value>実戦で検証された決定版の .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、煩わしい作業は不要です。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>ナビゲーションバーは、ユーザーの役割と権限に基づいて自動的に調整されます。</value>
@@ -802,7 +801,7 @@
     <value>これはテンプレートプロジェクトです</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>これはテンプレートプロジェクトであり、ここからボイジャーの旅が始まります...</value>
+    <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>TimeZoneInfo API 利用可能</value>
@@ -810,7 +809,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>タイムゾーン対応フィールド</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>AnduinOS、StatHub、Warpを含むプロダクショングレードのアプリケーションに信頼されています。このコードを単に共有するだけでなく、私たちのビジネス全体をこのコードで運用しています。</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -861,10 +860,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>GitHub Discussionsでコミュニティサポートを受けることができます。当社の</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>.NET 10 SDK、npm、そしてVisual StudioやJetBrains Riderのようなお好みのIDEが必要です。完全なセットアップガイドはドキュメントでご覧いただけます。</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>企業ユーザーは繰り返し登録する必要がありません。</value>
   </data>
   <data name="Your next challenge." xml:space="preserve">
@@ -883,13 +882,13 @@
     <value>ゼロ構成</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
-    <value>ゼロ許容リンティング</value>
+    <value>警告ゼロの厳格な Lint</value>
   </data>
   <data name="faster" xml:space="preserve">
     <value>より迅速に</value>
   </data>
   <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>お問い合わせや問題の報告はこちらへ。</value>
+    <value>にアクセスして、お問い合わせや問題の報告を行ってください。</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
     <value>はフリー・ソフトウェアです</value>
@@ -897,5 +896,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API 利用可能</value>
   </data>
-
 </root>

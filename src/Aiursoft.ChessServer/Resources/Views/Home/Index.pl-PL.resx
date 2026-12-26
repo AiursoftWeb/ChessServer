@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Obsługa „Fire-and-forget” dla długotrwałych zadań (np. e-maile lub AI), z funkcjonalnością interfejsu graficznego do zarządzania kolejką, przetwarzania równoległego i anulowania.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
@@ -60,7 +59,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Szablon Aiursoft to nasz ostateczny wybór dla projektów korporacyjnych! Jest stworzony z myślą o programistach, lekki, a jednocześnie potężny. Pozwala pominąć cały standardowy kod związany z uwierzytelnianiem i zarządzaniem użytkownikami.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -82,7 +81,7 @@
     <value>Automatyczne wdrażanie</value>
   </data>
   <data name="Auto compression and privacy" xml:space="preserve">
-    <value>Automatyczne ściskanie i prywatność</value>
+    <value>Automatyczna kompresja i prywatność</value>
   </data>
   <data name="Automatic AI translation into 28 languages." xml:space="preserve">
     <value>Automatyczne tłumaczenie AI na 28 języków.</value>
@@ -97,7 +96,7 @@
     <value>Automatyczne synchronizowanie ról</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatyczne obsługa stref czasowych</value>
+    <value>Automatyczna obsługa stref czasowych</value>
   </data>
   <data name="Automatic UTC/Local conversion" xml:space="preserve">
     <value>Automatyczna konwersja UTC/lokalna</value>
@@ -106,7 +105,7 @@
     <value>Automatyczne, napędzane przez AI tłumaczenie na 28 języków dla globalnego zasięgu.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatyczny, oparty na AI tłumaczenie na 28 języków.</value>
+    <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Automatycznie wdrażaj do klastrów Docker Swarm lub Kubernetes.</value>
@@ -121,7 +120,7 @@
     <value>Przyjazny dla początkujących</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Podwójny język - samouczki</value>
+    <value>Dwujęzyczne samouczki</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Zbuduj raz, uruchom gdziekolwiek. Pełna architektura kontenerowa.</value>
@@ -136,7 +135,7 @@
     <value>Stworzone z użyciem szablonu Aiursoft</value>
   </data>
   <data name="Built with enterprise-grade yet easy-to-learn native C#." xml:space="preserve">
-    <value>Stworzony z wykorzystaniem rozwiązań typu enterprise, a jednocześnie łatwych w nauce natywnego C#.</value>
+    <value>Stworzony w natywnym języku C# klasy korporacyjnej, a jednocześnie łatwym do nauczenia.</value>
   </data>
   <data name="Built-in" xml:space="preserve">
     <value>Wbudowane</value>
@@ -223,7 +222,7 @@
     <value>Koordynuj wygodnie</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
-    <value>Podstawowe rozliczanie tras &amp; DI</value>
+    <value>Podstawowy routing i DI</value>
   </data>
   <data name="Coverage Report" xml:space="preserve">
     <value>Raport pokrycia</value>
@@ -276,8 +275,8 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Natywny DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłączni w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>Twórz wyłącznie w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Doświadczenie programisty</value>
@@ -289,10 +288,10 @@
     <value>Natywny Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
-    <value>Dockerowany do wdrożenia</value>
+    <value>Skonteneryzowany do wdrożenia</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerizowany dla łatwego wdrożenia</value>
+    <value>Skonteneryzowany dla łatwego wdrożenia</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Dokumentacja</value>
@@ -355,7 +354,7 @@
     <value>Zarządzanie plikami i optymalizacja</value>
   </data>
   <data name="Fine-grained RBAC" xml:space="preserve">
-    <value>Ziarnistość RBAC</value>
+    <value>Szczegółowa kontrola dostępu RBAC</value>
   </data>
   <data name="Flake8/Pylint setup needed" xml:space="preserve">
     <value>Wymagane skonfigurowanie Flake8/Pylint</value>
@@ -391,13 +390,13 @@
     <value>Pełne RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Pełna stosowalność Open Source</value>
+    <value>Pełny stos Open Source</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>Pełna obsługa open source. Całkowicie darmowe oprogramowanie, bez płatnych funkcji. Zbudowane w pełni na otwartych standardach.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
-    <value>Pełna offline</value>
+    <value>W pełni offline</value>
   </data>
   <data name="Generic Dockerfile only" xml:space="preserve">
     <value>Tylko ogólny plik Dockerfile</value>
@@ -444,7 +443,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Oto niektóre z odpowiedzi, których możesz szukać.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Oto, co mają do powiedzenia programiści z naszej społeczności.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -462,8 +461,8 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Jak wdrożyć moją aplikację?</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Stworzyłem szablon Aiursoft, ponieważ zmęczył mnie proces konfiguracji tych samych mechanizmów uwierzytelniania, logowania i pipeline&apos;ów CI/CD dla każdego nowego projektu w firmie. To nie jest po prostu szablon; to skondensowane najlepsze praktyki pochodzące z lat pracy w środowiskach produkcyjnych o wysokiej wydajności. Pozwala mojemu zespołowi ominąć nudne ustawienia i od razu przejść do logiki biznesowej.</value>
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+    <value>Stworzyłem szablon Aiursoft, ponieważ zmęczył mnie proces konfiguracji tych samych mechanizmów uwierzytelniania, logowania i pipeline'ów CI/CD dla każdego nowego projektu w firmie. To nie jest po prostu szablon; to skondensowane najlepsze praktyki pochodzące z lat pracy w środowiskach produkcyjnych o wysokiej wydajności. Pozwala mojemu zespołowi ominąć nudne ustawienia i od razu przejść do logiki biznesowej.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Wsparcie dla IDE</value>
@@ -484,7 +483,7 @@
     <value>Zintegrowany System Zarządzania Plikami</value>
   </data>
   <data name="Integration Testing Harness" xml:space="preserve">
-    <value>Platform do testów integracyjnych</value>
+    <value>Środowisko do testów integracyjnych</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
     <value>Przyjazny dla praktykantów</value>
@@ -595,7 +594,7 @@
     <value>Wymaga ręcznej konfiguracji</value>
   </data>
   <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Wymaga wtyczek сторонних dostawców</value>
+    <value>Wymaga wtyczek zewnętrznych dostawców</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Brak zależności od żadnego dostawcy chmury. Uruchamiaj wszędzie, kiedy chcesz.</value>
@@ -712,15 +711,15 @@
     <value>Proste i łatwe</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Jedno Kontener</value>
+    <value>Jeden kontener</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Inteligentne zastępowanie konfiguracji</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Inteligentny tryb ciemny, który dopasowuje się do ustawień systemu użytkownika.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Inteligentny tryb ciemny, który automatycznie dostosowuje się do ustawień systemowych użytkownika.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -730,25 +729,25 @@
     <value>Standardowa implementacja. Przełączaj dostawców bez kompilacji.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Rozpocznij wysyłanie wartości.</value>
+    <value>Zacznij dostarczać wartość.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Rozpocznij nowy projekt</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Rozpocznij jednym poleceniem &apos;docker run&apos;.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Rozpocznij jednym poleceniem 'docker run'.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Uruchamia się bez żadnej konfiguracji</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Przestań pisać szablonów.</value>
+    <value>Przestań pisać powtarzalny kod.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Ścisłe zasady lintowania</value>
   </data>
   <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Streści testy jednostkowe</value>
+    <value>Rygorystyczne testy jednostkowe</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Ścisłe zasady lintingu i brak ostrzeżeń domyślnie.</value>
@@ -769,7 +768,7 @@
     <value>Rozmawiaj z graczami i widzami w trakcie rozgrywki.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
-    <value>Uruchomnik zadań</value>
+    <value>Narzędzie do uruchamiania zadań</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Kierownik Techniczny</value>
@@ -789,7 +788,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Filozofia</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>Definitywny, sprawdzony w praktyce fundament dla firmowego środowiska .NET. Od uwierzytelniania po sztuczną inteligencję — rozwiązaliśmy trudne problemy, dzięki czemu nie musisz tego robić sam.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -805,13 +804,13 @@
     <value>To jest projekt szablonowy, od którego rozpoczynamy naszą podróż...</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
-    <value>API TimeZoneInfo jest dostępna</value>
+    <value>Dostępne API TimeZoneInfo</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Pola uwzględniające strefy czasowe</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Uwierzytelnione przez aplikacje produkcyjne, w tym AnduinOS, StatHub i Warp. Nie tylko udostępniamy ten kod; działamy na nim całą swoją firmę.</value>
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+    <value>Sprawdzone przez aplikacje produkcyjne, w tym AnduinOS, StatHub i Warp. Nie tylko udostępniamy ten kod — opieramy na nim całą naszą firmę.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Zintegrowane środowisko</value>
@@ -861,11 +860,11 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Wsparcie społeczności możesz uzyskać za pośrednictwem GitHub Discussions. Odwiedź naszą</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Będziesz potrzebować .NET 10 SDK, npm oraz ulubionego środowiska IDE, takiego jak Visual Studio lub JetBrains Rider. Pełny przewodnik konfiguracji znajdziesz w naszej dokumentacji.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
-    <value>Twoje użytkownicy korporacyjni nie muszą się ponownie rejestrować.</value>
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+    <value>Twoi użytkownicy korporacyjni nie muszą się wielokrotnie rejestrować.</value>
   </data>
   <data name="Your next challenge." xml:space="preserve">
     <value>Twoje kolejne wyzwanie.</value>
@@ -897,5 +896,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>Dostępne API java.time</value>
   </data>
-
 </root>

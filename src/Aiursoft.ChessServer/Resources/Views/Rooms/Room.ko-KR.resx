@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="10 minutes" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="10 minutes" xml:space="preserve">
     <value>10분</value>
   </data>
   <data name="15 minutes" xml:space="preserve">
@@ -97,7 +96,7 @@
     <value>방장</value>
   </data>
   <data name="Increment per move" xml:space="preserve">
-    <value>수당초 증가 시간</value>
+    <value>수당 추가 시간</value>
   </data>
   <data name="Invitation link" xml:space="preserve">
     <value>초대 링크</value>
@@ -133,7 +132,7 @@
     <value>메시지</value>
   </data>
   <data name="Model" xml:space="preserve">
-    <value>Model</value>
+    <value>모델</value>
   </data>
   <data name="More" xml:space="preserve">
     <value>더 보기</value>
@@ -202,7 +201,7 @@
     <value>컴퓨터 수 두기 다시 시도</value>
   </data>
   <data name="Room controls" xml:space="preserve">
-    <value>대기실 컨트롤</value>
+    <value>방 컨트롤</value>
   </data>
   <data name="Room name" xml:space="preserve">
     <value>방 이름</value>
@@ -273,5 +272,4 @@
   <data name="{0} seconds" xml:space="preserve">
     <value>{0}초</value>
   </data>
-
 </root>
