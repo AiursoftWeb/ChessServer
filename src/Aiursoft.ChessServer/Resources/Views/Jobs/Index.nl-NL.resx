@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Acties</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>Geannuleerd</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Maakt testtaken aan in verschillende wachtrijen (15-30s slaap, 10% falen). Taken in verschillende wachtrijen worden parallel uitgevoerd.</value>
+    <value>Maakt testtaken aan in verschillende wachtrijen (15-30s wachttijd, 10% foutpercentage). Taken in verschillende wachtrijen worden parallel uitgevoerd.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Mislukt</value>
@@ -49,7 +48,7 @@
     <value>Monitor en beheer achtergrondtaakwachtrijen en hun uitvoeringsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Bewerk en beheer achtergrondtaakwachtrijen. Start elke geregistreerde taak handmatig of laat de scheduler deze automatisch uitvoeren.</value>
+    <value>Monitor en beheer achtergrondtaakwachtrijen. Start elke geregistreerde taak handmatig of laat de scheduler deze automatisch uitvoeren.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Niet uitgevoerd</value>
@@ -85,7 +84,7 @@
     <value>In wachtrij gezet op</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Recent Execution History</value>
+    <value>Recente uitvoeringsgeschiedenis</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Geregistreerde taken</value>
@@ -102,5 +101,4 @@
   <data name="last hour" xml:space="preserve">
     <value>laatste uur</value>
   </data>
-
 </root>

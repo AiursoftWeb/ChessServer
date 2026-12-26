@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="10 minutes" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="10 minutes" xml:space="preserve">
     <value>10 分鐘</value>
   </data>
   <data name="15 minutes" xml:space="preserve">
@@ -73,7 +72,7 @@
     <value>拖曳以更改角色</value>
   </data>
   <data name="Drop here" xml:space="preserve">
-    <value>放喺呢度</value>
+    <value>拖放至此處</value>
   </data>
   <data name="Empty seat" xml:space="preserve">
     <value>空座位</value>
@@ -94,7 +93,7 @@
     <value>遊戲資訊</value>
   </data>
   <data name="Host" xml:space="preserve">
-    <value>主持人</value>
+    <value>房主</value>
   </data>
   <data name="Increment per move" xml:space="preserve">
     <value>每步增加時間</value>
@@ -127,13 +126,13 @@
     <value>大廳</value>
   </data>
   <data name="Make host" xml:space="preserve">
-    <value>設為主持人</value>
+    <value>設為房主</value>
   </data>
   <data name="Message" xml:space="preserve">
     <value>訊息</value>
   </data>
   <data name="Model" xml:space="preserve">
-    <value>Model</value>
+    <value>模型</value>
   </data>
   <data name="More" xml:space="preserve">
     <value>更多</value>
@@ -238,7 +237,7 @@
     <value>交換棋子顏色</value>
   </data>
   <data name="The next human becomes host when the host leaves. The room closes when everyone leaves. Refreshing or reconnecting has a 60-second grace period." xml:space="preserve">
-    <value>主持人離開後，下一位人類玩家會成為主持人。所有人離開後，房間便會關閉。重新整理或重新連線設有 60 秒寬限期。</value>
+    <value>房主離開後，下一位人類玩家會成為房主。所有人離開後，房間便會關閉。重新整理或重新連線設有 60 秒寬限期。</value>
   </data>
   <data name="The room changed. Review the current settings and try again." xml:space="preserve">
     <value>房間已變更。請查看目前的設定，然後再試一次。</value>
@@ -250,7 +249,7 @@
     <value>此人已離開房間。</value>
   </data>
   <data name="This room has closed. Return to the lobby." xml:space="preserve">
-    <value>此房間已關閉。返回大堂。</value>
+    <value>此房間已關閉。請返回大廳。</value>
   </data>
   <data name="This seat is occupied. Move or remove its player first." xml:space="preserve">
     <value>此座位已有人佔用。請先移動或移除此座位上的玩家。</value>
@@ -273,5 +272,4 @@
   <data name="{0} seconds" xml:space="preserve">
     <value>{0} 秒</value>
   </data>
-
 </root>

@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>دعم &quot;Fire-and-forget&quot; للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>دعم "Fire-and-forget" للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>نظام مدمج للتحكم في الوصول القائم على الأدوار (RBAC) لإدارة دقيقة للصلاحيات.</value>
@@ -49,7 +48,7 @@
     <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
   </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
-    <value>احقق المزيد مع قالب Aiursoft</value>
+    <value>حقّق المزيد مع قالب Aiursoft</value>
   </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>واجهات نقاط نهاية صحة Actuator مدمجة</value>
@@ -60,7 +59,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>يُعتبر قالب Aiursoft خيارنا النهائي لمشاريع المؤسسات! فهو مصمم خصيصًا للمطورين، ويتميز بخفته مع قوته. يمكننا تخطي جميع الإجراءات الروتينية للمصادقة وإدارة المستخدمين.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -166,7 +165,7 @@
     <value>لوحة تحكم إدارية مدمجة</value>
   </data>
   <data name="Built-in method-level security" xml:space="preserve">
-    <value>أمان مستوى الطريقة المدمج</value>
+    <value>أمان مدمج على مستوى الدوال (Method-level)</value>
   </data>
   <data name="Built-in timezone configuration" xml:space="preserve">
     <value>تكوين المنطقة الزمنية المدمج</value>
@@ -187,7 +186,7 @@
     <value>خادم الشطرنج</value>
   </data>
   <data name="ChessServer computer game" xml:space="preserve">
-    <value>لعبة ChessServer على الكمبيوتر</value>
+    <value>مباراة ضد الكمبيوتر في ChessServer</value>
   </data>
   <data name="Choose a nickname to play, or sign in to save your games." xml:space="preserve">
     <value>اختر اسمًا مستعارًا للعب، أو سجّل الدخول لحفظ مبارياتك.</value>
@@ -199,7 +198,7 @@
     <value>اختر من بين ثمانية مستويات، بدءًا من الحركات القانونية العشوائية للمبتدئين وصولًا إلى عمليات بحث أعمق للمحرّك.</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>يأتي مع دعم Docker لDeployment مبسطة وثابتة.</value>
+    <value>يأتي مع دعم Docker لنشر مبسط ومتسق.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>يأتي مع دعم كامل لـ Docker لنشر مبسط وموثوق ومتناسق.</value>
@@ -220,7 +219,7 @@
     <value>التحقق من الاتساق</value>
   </data>
   <data name="Coordinate Comfortably" xml:space="preserve">
-    <value>coordination بسلاسة</value>
+    <value>نسّق بسلاسة</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
     <value>التوجيه الأساسي وحقن التبعيات</value>
@@ -250,7 +249,7 @@
     <value>لوحة تحكم للمهام الخلفية</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>يوم 1 الامتثال والأمان.</value>
+    <value>الامتثال والأمان منذ اليوم الأول.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>جاهز من اليوم الأول</value>
@@ -271,12 +270,12 @@
     <value>مُصمم خصيصًا لعصر الحاويات. يشمل خطوط تشغيل CI/CD المُهيأة مسبقًا لـ GitLab. قم برفع الكود، نجاح التحقق الصارم من التنسيق، الاختبار التلقائي، والنشر تلقائيًا إلى Docker Swarm أو Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
-    <value>مطوّر وانتاج</value>
+    <value>التطوير والإنتاج</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>مُصمم لبيئة DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>قم بتطوير النظام بشكل حصري باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل التواريخ وعرضها بتوقيت المستخدم المحلي.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -286,13 +285,13 @@
     <value>صفحة المناقشات</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native Docker</value>
+    <value>متوافق أصليًا مع Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>معبأ في حاويات للنشر</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>مُحَوَّل إلى دوكير لDeployment سهل</value>
+    <value>مُعبّأ في حاويات Docker لنشر سهل</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>التوثيق</value>
@@ -385,7 +384,7 @@
     <value>الأسئلة الشائعة</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>من المصمم</value>
+    <value>كلمة المهندس المعماري</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>التحكم بالوصول القائم على الصلاحيات الكامل</value>
@@ -424,7 +423,7 @@
     <value>إدارة المهام المتكررة مثل التنظيف والمزامنة باستخدام واجهة مستخدم شاملة لمراقبة سجلات التنفيذ والسجلات.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>دروس تطبيقية مناسبة لمتدربين علوم الحاسوب.</value>
+    <value>دروس تطبيقية مناسبة لمتدربي علوم الحاسوب.</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>مكتوب يدويًا بناءً على السياسات</value>
@@ -444,7 +443,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>إليك بعض الإجابات التي قد تبحث عنها.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>إليكم ما يقوله المطورون من مجتمعنا.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -462,8 +461,8 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>كيف أقوم بنشر تطبيقي؟</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>بنيت Aiursoft Template لأنني كنت متعبًا من إعداد نفس أنظمة المصادقة، السجلات، وخطوط أنابيب CI/CD لكل مشروع مؤسسي جديد. هذا ليس مجرد قالب؛ بل هو أفضل الممارسات المُكثفة من سنوات من البيئات الإنتاجية عالية التوافر. يسمح لفريقي بالتجاهل التهيئة المملة والقفز مباشرة إلى المنطق التجاري.</value>
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+    <value>بنيت Aiursoft Template لأنني سئمت من إعداد نفس أنظمة المصادقة والسجلات وخطوط أنابيب CI/CD لكل مشروع مؤسسي جديد. هذا ليس مجرد قالب؛ بل هو خلاصة أفضل الممارسات من سنوات في بيئات الإنتاج عالية التزامن. إنه يتيح لفريقي تخطي الإعداد الممل والانتقال مباشرة إلى منطق الأعمال.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>دعم بيئة التطوير المتكاملة</value>
@@ -523,7 +522,7 @@
     <value>رخصة MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
-    <value>الحفاظ على جودة الرمز العالي</value>
+    <value>الحفاظ على جودة الكود العالية</value>
   </data>
   <data name="Make your move" xml:space="preserve">
     <value>حان دورك</value>
@@ -541,7 +540,7 @@
     <value>التعامل مع مناطق زمنية متعددة</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>دعم مزود قواعد البيانات متعددة</value>
+    <value>دعم مزودي قواعد البيانات المتعددين</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>دعم قواعد بيانات متعددة</value>
@@ -604,7 +603,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>نموذج كائن العلائقي وهجرات قاعدة البيانات</value>
+    <value>ORM وترحيلات قاعدة البيانات</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>قادر على العمل دون اتصال</value>
@@ -652,7 +651,7 @@
     <value>مؤشرات الصحة والاستعداد مُهيّأة مسبقاً /healthz</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>ممرات CI/CD المُهيأة مسبقًا بشكل خاص لـ GitLab.</value>
+    <value>خطوط أنابيب CI/CD مُهيّأة مسبقًا خصيصًا لـ GitLab.</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>مُهيأة مسبقًا ومُختبرة</value>
@@ -717,10 +716,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>تجاوزات الإعداد الذكية</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>وضع الظلام الذكي الذي يتكيف مع إعدادات نظام المستخدم.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>وضع الظلام الذكي الذي يتكيف تلقائيًا مع إعدادات نظام المستخدم.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -735,8 +734,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>بدء مشروع جديد</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>ابدأ بتنفيذ أمر واحد فقط هو &apos;docker run&apos;.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>ابدأ بتنفيذ أمر واحد فقط هو 'docker run'.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>يبدأ بدون أي إعداد</value>
@@ -757,13 +756,13 @@
     <value>قواعد التحقق الصارمة مع 0 تحذيرات في المشروع الافتراضي.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>تصحيح صارم ومتزامن</value>
+    <value>فحص كود صارم ومتسق</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>يدعم JetBrains Rider لتصحيح أنماط الكود بسهولة.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لضمان التفادي السلس.</value>
+    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
   </data>
   <data name="Talk with the players and spectators while the game unfolds." xml:space="preserve">
     <value>تحدّث مع اللاعبين والمتفرجين أثناء سير المباراة.</value>
@@ -789,7 +788,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>الفلسفة</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>الأساس المؤسسي المتميز، المختبر في الميدان، لمنصة .NET المؤسسية. من المصادقة إلى الذكاء الاصطناعي، فقد حللنا الجزء الصعب حتى لا يتعين عليك ذلك.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -810,7 +809,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>حقول مدركة للمنطقة الزمنية</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>مُوثوق به من قبل تطبيقات إنتاجية بما في ذلك AnduinOS وStatHub وWarp. لا نشارك هذا الكود فقط؛ بل نُدير عملنا بالكامل عليه.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -829,7 +828,7 @@
     <value>استخدم حساب مؤسستك. تظل هويتك معك عبر الألعاب.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
-    <value>عرض على جيثب</value>
+    <value>عرض على GitHub</value>
   </data>
   <data name="Watch live games" xml:space="preserve">
     <value>شاهد المباريات المباشرة</value>
@@ -861,10 +860,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>يمكنك الحصول على دعم المجتمع عبر مناقشات GitHub. يرجى زيارة</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>ستحتاج إلى .NET 10 SDK و npm وبيئة التطوير المتكاملة المفضلة لديك، مثل Visual Studio أو JetBrains Rider. يمكنك العثور على دليل الإعداد الكامل في وثائقنا.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>لا يحتاج مستخدمو المؤسسة إلى التسجيل بشكل متكرر.</value>
   </data>
   <data name="Your next challenge." xml:space="preserve">
@@ -880,7 +879,7 @@
     <value>تكوين صفري (SQLite)</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>توصيل صفر</value>
+    <value>دون الحاجة إلى إعداد</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>فحص صارم بدون تسامح</value>
@@ -897,5 +896,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>توفر واجهة برمجة التطبيقات java.time</value>
   </data>
-
 </root>

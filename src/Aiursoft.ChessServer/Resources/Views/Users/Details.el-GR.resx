@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Account Details" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Account Details" xml:space="preserve">
     <value>Στοιχεία Λογαριασμού</value>
   </data>
-  <data name="An overview of the user&apos;s profile, assigned roles, and effective permissions." xml:space="preserve">
+  <data name="An overview of the user's profile, assigned roles, and effective permissions." xml:space="preserve">
     <value>Μια επισκόπηση του προφίλ του χρήστη, των ανατεθειμένων ρόλων και των ενεργών δικαιωμάτων.</value>
   </data>
   <data name="Assigned Roles" xml:space="preserve">
@@ -43,10 +42,10 @@
     <value>Επεξεργασία αυτού του χρήστη</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Αποτελεσματικά Δικαιώματα</value>
+    <value>Ενεργά Δικαιώματα</value>
   </data>
   <data name="Effective Permissions (from all roles)" xml:space="preserve">
-    <value>Αποτελεσματικά Δικαιώματα (από όλους τους ρόλους)</value>
+    <value>Ενεργά Δικαιώματα (από όλους τους ρόλους)</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Email</value>
@@ -58,7 +57,7 @@
     <value>Στοιχεία Προφίλ</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Αυτός ο χρήστης δεν έχει αποτελεσματικά δικαιώματα.</value>
+    <value>Αυτός ο χρήστης δεν έχει ενεργά δικαιώματα.</value>
   </data>
   <data name="This user has not been assigned any roles." xml:space="preserve">
     <value>Αυτός ο χρήστης δεν έχει ανατεθεί σε κανένα ρόλο.</value>
@@ -69,5 +68,4 @@
   <data name="User name" xml:space="preserve">
     <value>Όνομα χρήστη</value>
   </data>
-
 </root>

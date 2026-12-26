@@ -1,31 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Access Denied" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access Denied" xml:space="preserve">
     <value>Pristup odbijen</value>
   </data>
   <data name="Administration" xml:space="preserve">
     <value>Administracija</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Pozadinske poslove</value>
+    <value>Pozadinski poslovi</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Neispravni zahtjev</value>
@@ -61,16 +60,16 @@
     <value>Nadzorna ploča</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>Brisanje računa</value>
+    <value>Obriši račun</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
     <value>Obriši ulogu</value>
   </data>
   <data name="Delete User" xml:space="preserve">
-    <value>Brisanje korisnika</value>
+    <value>Briši korisnika</value>
   </data>
   <data name="Directory" xml:space="preserve">
-    <value>Imenik</value>
+    <value>Direktorij</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>Uredi ulogu</value>
@@ -82,10 +81,10 @@
     <value>Greška</value>
   </data>
   <data name="Features" xml:space="preserve">
-    <value>Funkcije</value>
+    <value>Funkcionalnosti</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Početna</value>
@@ -115,7 +114,7 @@
     <value>Nije pronađeno</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalji dozvole</value>
+    <value>Detalji dopuštenja</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Dozvole</value>
@@ -171,5 +170,4 @@
   <data name="Users" xml:space="preserve">
     <value>Korisnici</value>
   </data>
-
 </root>

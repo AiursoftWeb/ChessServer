@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Dukungan &quot;Fire-and-forget&quot; untuk tugas berjalan panjang (seperti email atau AI), dilengkapi antarmuka GUI untuk manajemen antrian, pemrosesan paralel, dan pembatalan.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Dukungan "Fire-and-forget" untuk tugas berjalan panjang (seperti email atau AI), dilengkapi antarmuka GUI untuk manajemen antrian, pemrosesan paralel, dan pembatalan.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Sistem Role-Based Access Control (RBAC) bawaan untuk manajemen izin yang terperinci.</value>
@@ -60,7 +59,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Template adalah pilihan utama kami untuk proyek perusahaan! Template ini dibangun untuk pengembang, ringan namun bertenaga. Kami bisa melewati semua kode boilerplate untuk autentikasi dan manajemen pengguna.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -127,7 +126,7 @@
     <value>Bangun sekali, jalankan di mana saja. Arsitektur yang sepenuhnya terkontainerisasi.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>Bangun hal besar berikutnya Anda,</value>
+    <value>Bangun hal besar Anda berikutnya,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Dibuat untuk insinyur yang peduli pada kualitas.</value>
@@ -199,13 +198,13 @@
     <value>Pilih dari delapan tingkat, mulai dari langkah legal acak untuk pemula hingga pencarian mesin yang lebih mendalam.</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
+    <value>Dilengkapi dukungan Docker untuk deployment yang sederhana dan konsisten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Dilengkapi dengan dukungan Docker penuh untuk penyebaran yang disederhanakan, konsisten, dan andal.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
-    <value>Datang dengan pengujian unit yang ketat, membuat pengembangan berbasis pengujian menjadi mudah.</value>
+    <value>Dilengkapi pengujian unit yang ketat, sehingga pengembangan berbasis pengujian menjadi mudah.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Dokumentasi Komprehensif</value>
@@ -220,7 +219,7 @@
     <value>Validasi Konsistensi</value>
   </data>
   <data name="Coordinate Comfortably" xml:space="preserve">
-    <value>Berkordinasi dengan Nyaman</value>
+    <value>Berkoordinasi dengan Nyaman</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
     <value>Perutean Inti &amp; DI</value>
@@ -276,7 +275,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Native DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Kembangkan secara eksklusif dalam UTC sementara sistem secara otomatis mengonversi dan menampilkan tanggal dalam zona waktu lokal pengguna.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -292,7 +291,7 @@
     <value>Terdockerisasi untuk Deployment</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized untuk Deploi Mudah</value>
+    <value>Terkontainerisasi Docker untuk Deployment yang Mudah</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Dokumentasi</value>
@@ -355,7 +354,7 @@
     <value>Pengelolaan &amp; Optimasi File</value>
   </data>
   <data name="Fine-grained RBAC" xml:space="preserve">
-    <value>RBAC Berbutir Halus</value>
+    <value>RBAC Terperinci</value>
   </data>
   <data name="Flake8/Pylint setup needed" xml:space="preserve">
     <value>Diperlukan pengaturan Flake8/Pylint</value>
@@ -415,7 +414,7 @@
     <value>Skala Global</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Go global tanpa usaha ekstra.</value>
+    <value>Jangkau pasar global tanpa usaha ekstra.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Buka dasbor</value>
@@ -444,7 +443,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Berikut adalah beberapa jawaban yang mungkin Anda cari.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Inilah yang dikatakan para pengembang dari komunitas kami.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -462,8 +461,8 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Bagaimana cara saya menerapkan aplikasi saya?</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Saya membuat Aiursoft Template karena saya lelah mengatur pipeline Auth, Log, dan CI/CD yang sama untuk setiap proyek perusahaan baru. Ini bukan sekadar template; ini adalah praktik terbaik yang telah terkristalisasi dari bertahun-tahun lingkungan produksi dengan koneksi tinggi. Ini memungkinkan tim saya melewati pengaturan yang membosankan dan langsung fokus pada logika bisnis.</value>
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+    <value>Saya membuat Aiursoft Template karena saya lelah mengatur pipeline Auth, Log, dan CI/CD yang sama untuk setiap proyek perusahaan baru. Ini bukan sekadar template; ini adalah praktik terbaik yang telah terkristalisasi dari bertahun-tahun lingkungan produksi berkonkurensi tinggi. Ini memungkinkan tim saya melewati pengaturan yang membosankan dan langsung fokus pada logika bisnis.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Dukungan IDE</value>
@@ -658,7 +657,7 @@
     <value>Prakonfigurasi dan teruji</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
-    <value>Pipa yang dikonfigurasi sebelumnya untuk dev/prod</value>
+    <value>Pipeline yang telah dikonfigurasi sebelumnya untuk dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Gate Kualitas</value>
@@ -715,12 +714,12 @@
     <value>Container Tunggal</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Opsi Pengaturan Cerdas</value>
+    <value>Penggantian Konfigurasi Cerdas</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Mode gelap cerdas yang menyesuaikan dengan pengaturan sistem pengguna.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Mode gelap cerdas yang secara otomatis menyesuaikan dengan pengaturan sistem pengguna.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -735,8 +734,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Mulai proyek baru</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Mulai dengan satu perintah &apos;docker run&apos; saja.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Mulai dengan satu perintah 'docker run' saja.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Dimulai tanpa konfigurasi apa pun</value>
@@ -763,7 +762,7 @@
     <value>Mendukung JetBrains Rider untuk perbaikan gaya kode yang mudah.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Mendukung kedua variabel lingkungan dan pengaturan berbasis database, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk pembaruan yang mulus.</value>
+    <value>Mendukung baik variabel lingkungan maupun pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
   </data>
   <data name="Talk with the players and spectators while the game unfolds." xml:space="preserve">
     <value>Mengobrollah dengan para pemain dan penonton selama pertandingan berlangsung.</value>
@@ -778,7 +777,7 @@
     <value>Integrasi Terminus tersedia</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
-    <value>Uji irisan dengan MockMvc</value>
+    <value>Pengujian parsial (test slices) dengan MockMvc</value>
   </data>
   <data name="TestCase with test client" xml:space="preserve">
     <value>TestCase dengan klien pengujian</value>
@@ -787,10 +786,10 @@
     <value>Modul pengujian tersedia</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
-    <value>Filsafat</value>
+    <value>Filosofi</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Dasar perusahaan .NET yang pasti dan telah teruji dalam pertempuran. Dari Otentikasi hingga Kecerdasan Buatan, kami telah menyelesaikan bagian-bagian sulit sehingga Anda tidak perlu melakukannya.</value>
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+    <value>Fondasi enterprise .NET yang definitif dan teruji di produksi. Dari autentikasi hingga AI, kami telah menyelesaikan bagian-bagian sulit sehingga Anda tidak perlu melakukannya.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Bilah navigasi secara otomatis menyesuaikan berdasarkan peran dan izin pengguna.</value>
@@ -808,9 +807,9 @@
     <value>API TimeZoneInfo tersedia</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
-    <value>Bidang yang menyadari zona waktu</value>
+    <value>Kolom yang mendukung zona waktu</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>Dipercaya oleh aplikasi produksi berkualitas tinggi termasuk AnduinOS, StatHub, dan Warp. Kami tidak hanya berbagi kode ini; kami menjalankan seluruh bisnis kami berdasarkan kode ini.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -861,10 +860,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Anda bisa mendapatkan dukungan komunitas melalui GitHub Discussions. Silakan kunjungi</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Anda akan memerlukan .NET 10 SDK, npm, dan IDE favorit Anda, seperti Visual Studio atau JetBrains Rider. Anda dapat menemukan panduan penyiapan lengkap di dokumentasi kami.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>Pengguna perusahaan Anda tidak perlu mendaftar berulang kali.</value>
   </data>
   <data name="Your next challenge." xml:space="preserve">
@@ -897,5 +896,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>API java.time tersedia</value>
   </data>
-
 </root>

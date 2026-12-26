@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="A draw cannot be offered now." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A draw cannot be offered now." xml:space="preserve">
     <value>现在无法提出和棋。</value>
   </data>
   <data name="Abort game" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>接受再来一局</value>
   </data>
   <data name="After 90 seconds without your opponent, you may claim the result. A computer game ends after two minutes away; a game with both players away ends after ten minutes." xml:space="preserve">
-    <value>对手离线 90 秒后，您可以申请判定结果。电脑对局在对手离线两分钟后结束；双方玩家均离线时，对局在十分钟后结束。</value>
+    <value>对手离线 90 秒后，您可以申请判定结果。人机对局在您离线两分钟后结束；双方玩家均离线时，对局在十分钟后结束。</value>
   </data>
   <data name="All rooms are busy. Please try again later." xml:space="preserve">
     <value>所有房间都已满，请稍后重试。</value>
@@ -94,7 +93,7 @@
     <value>断开连接后有 60 秒的宽限期可供重新连接。所有人离开后，房间将关闭。</value>
   </data>
   <data name="Dismiss offer" xml:space="preserve">
-    <value>撤销提议</value>
+    <value>关闭提议</value>
   </data>
   <data name="Draw" xml:space="preserve">
     <value>和棋</value>
@@ -268,7 +267,7 @@
     <value>模型网关拒绝了该请求。自动重试已停止。请选择其他模型，或请管理员检查其配置。</value>
   </data>
   <data name="The model service failed after three attempts. Automatic retries have stopped. The host can retry the move." xml:space="preserve">
-    <value>模型服务在尝试三次后仍然失败。自动重试已停止。主持人可以重试此次移动。</value>
+    <value>模型服务在尝试三次后仍然失败。自动重试已停止。房主可以重试这步棋。</value>
   </data>
   <data name="The position changed. Your board has been synchronized." xml:space="preserve">
     <value>局面已发生变化。棋盘已同步。</value>
@@ -345,5 +344,4 @@
   <data name="{0} wins" xml:space="preserve">
     <value>{0}获胜</value>
   </data>
-
 </root>

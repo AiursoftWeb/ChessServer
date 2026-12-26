@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Hành động</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>Đã hủy</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Tạo các công việc kiểm thử trong các hàng đợi khác nhau (ngủ 15-30 giây, tỷ lệ lỗi 10%). Các công việc trong các hàng đợi khác nhau chạy song song.</value>
+    <value>Tạo các công việc kiểm thử trong các hàng đợi khác nhau (tạm dừng 15-30 giây, tỷ lệ lỗi 10%). Các công việc trong các hàng đợi khác nhau chạy song song.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Thất bại</value>
@@ -58,7 +57,7 @@
     <value>Nhiệm vụ mới A</value>
   </data>
   <data name="New Job B" xml:space="preserve">
-    <value>Job mới B</value>
+    <value>Nhiệm vụ mới B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
     <value>Không có tác vụ nền nào được đăng ký. Thêm tác vụ bằng cách sử dụng services.AddBackgroundJob&lt;TJob&gt;() trong Startup.cs.</value>
@@ -102,5 +101,4 @@
   <data name="last hour" xml:space="preserve">
     <value>giờ qua</value>
   </data>
-
 </root>

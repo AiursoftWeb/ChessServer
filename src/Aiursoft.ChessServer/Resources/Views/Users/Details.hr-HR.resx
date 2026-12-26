@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Account Details" xml:space="preserve">
-    <value>Podaci o računu</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Account Details" xml:space="preserve">
+    <value>Detalji računa</value>
   </data>
   <data name="Assigned Roles" xml:space="preserve">
     <value>Dodijeljene uloge</value>
@@ -31,28 +30,27 @@
     <value>Vrijeme kreiranja</value>
   </data>
   <data name="Delete this User" xml:space="preserve">
-    <value>Obriši ovog korisnika</value>
+    <value>Izbriši ovog korisnika</value>
   </data>
   <data name="Edit this User" xml:space="preserve">
     <value>Uredi ovog korisnika</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Učinkovite dozvole</value>
+    <value>Važeća dopuštenja</value>
   </data>
   <data name="Profile Details" xml:space="preserve">
-    <value>Podaci profila</value>
+    <value>Detalji profila</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Ovaj korisnik nema nijednu važeću dozvolu.</value>
+    <value>Ovaj korisnik nema nijednu aktivnu dozvolu.</value>
   </data>
   <data name="This user has not been assigned any roles." xml:space="preserve">
-    <value>Ovaj korisnik nema dodijeljene uloge.</value>
+    <value>Ovom korisniku nisu dodijeljene nikakve uloge.</value>
   </data>
   <data name="User Details:" xml:space="preserve">
-    <value>Detalji korisnika:</value>
+    <value>Podaci o korisniku:</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Korisničko ime</value>
   </data>
-
 </root>
