@@ -36,7 +36,7 @@
     <ProjectReference Include="..\Aiursoft.ChessServer.Sqlite\Aiursoft.ChessServer.Sqlite.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Aiursoft.AiurObserver.WebSocket.Server" Version="10.0.18" />
+    <PackageReference Include="Aiursoft.AiurObserver.WebSocket.Server" Version="10.0.19" />
     <PackageReference Include="Aiursoft.GptClient" Version="10.0.31" />
     <PackageReference Include="Gera.Chess" Version="1.2.0" />
     <PackageReference Include="LynxChess.Lynx" Version="1.11.0" />
