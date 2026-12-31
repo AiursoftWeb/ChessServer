@@ -13,6 +13,7 @@ using Aiursoft.ChessServer.Services.BackgroundJobs;
 using Aiursoft.ChessServer.Sqlite;
 using Aiursoft.UiStack.Layout;
 using Aiursoft.UiStack.Navigation;
+using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Mvc.Razor;
 using Aiursoft.ClickhouseLoggerProvider;
 using Newtonsoft.Json;
@@ -29,6 +30,21 @@ public class Startup : IWebStartup
         // AppSettings.
         services.Configure<AppSettings>(configuration.GetSection("AppSettings"));
         services.Configure<OpenAIConfiguration>(configuration.GetSection("OpenAI"));
+
+        // Support multi-hop TLS-terminating reverse proxies in Docker (e.g. Cloudflare -> Caddy -> Swarm)
+        // while keeping ForwardLimit bounded so untrusted client X-Forwarded-For values cannot spoof rate-limit IPs.
+        if (EntryExtends.IsInDocker())
+        {
+            services.Configure<ForwardedHeadersOptions>(options =>
+            {
+                options.ForwardedHeaders = ForwardedHeaders.XForwardedFor |
+                                           ForwardedHeaders.XForwardedHost |
+                                           ForwardedHeaders.XForwardedProto;
+                options.KnownIPNetworks.Clear();
+                options.KnownProxies.Clear();
+                options.ForwardLimit = 2;
+            });
+        }
         services.AddScoped(provider =>
         {
             var http = provider.GetRequiredService<IHttpClientFactory>().CreateClient("chess-llm");
