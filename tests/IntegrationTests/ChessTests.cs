@@ -7,6 +7,7 @@ using System.Text;
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging.Abstractions;
+using Aiursoft.ChessServer.Controllers;
 using Aiursoft.ChessServer.Data;
 using Aiursoft.ChessServer.Entities;
 using Aiursoft.ChessServer.Services.BackgroundJobs;
@@ -1284,6 +1285,128 @@ public class ChessTests : TestBase
         await sessions.ClaimGuestAsync(guest.Id, registered);
         Assert.AreEqual(registered.Id, database.GetChallenge(id)!.Creator.Id);
         Assert.IsFalse(database.GetChallenge(id)!.Creator.IsGuest);
+    }
+
+    [TestMethod]
+    public void WebSocketOriginValidationMatrix_HandlesDefaultPortsReverseProxyAndRejections()
+    {
+        static HttpRequest BuildRequest(string scheme, string host, string? origin, string? forwardedProto = null)
+        {
+            var context = new DefaultHttpContext();
+            context.Request.Scheme = scheme;
+            context.Request.Host = new HostString(host);
+            if (origin != null)
+            {
+                context.Request.Headers.Origin = origin;
+            }
+            if (forwardedProto != null)
+            {
+                context.Request.Headers["X-Forwarded-Proto"] = forwardedProto;
+            }
+            return context.Request;
+        }
+
+        // Allowed: direct HTTPS default port & explicit :443 normalization.
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://chess.aiursoft.com")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://chess.aiursoft.com:443")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com:443", "https://chess.aiursoft.com")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("wss", "chess.aiursoft.com", "https://chess.aiursoft.com")));
+
+        // Allowed: single-hop and multi-hop reverse proxy terminating TLS (Cloudflare -> Caddy -> Swarm).
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com", "https://chess.aiursoft.com", "https")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com:443", "https://chess.aiursoft.com", "https")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com", "https://chess.aiursoft.com", "https, http")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com", "https://chess.aiursoft.com:443", "https, http")));
+
+        // Allowed: direct HTTP default port :80, local dev, and matching custom port.
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.local", "http://chess.local")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.local:80", "http://chess.local")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.local", "http://chess.local:80")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "localhost:5000", "http://localhost:5000")));
+        Assert.IsTrue(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com:8443", "https://chess.aiursoft.com:8443")));
+
+        // Rejected: missing/empty Origin (browser-only game sockets).
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", null)));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", string.Empty)));
+
+        // Rejected: HTTP downgrade on HTTPS or reverse-proxied HTTPS.
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "http://chess.aiursoft.com")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "http://chess.aiursoft.com", "http")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com", "http://chess.aiursoft.com", "https")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "chess.aiursoft.com", "http://chess.aiursoft.com", "https, http")));
+
+        // Rejected: cross-origin, cross-subdomain, cross-port, unproxied scheme mismatch, and invalid schemes.
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://evil.example")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://sub.chess.aiursoft.com")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://other.aiursoft.com")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "https://chess.aiursoft.com:8443")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("http", "localhost:5000", "https://localhost:5000")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "null")));
+        Assert.IsFalse(ChessController.IsAllowedWebSocketOrigin(BuildRequest("https", "chess.aiursoft.com", "javascript:alert(1)")));
+    }
+
+    [TestMethod]
+    public async Task WebSocketAllowsReverseProxiedHttpsOriginAndRejectsDowngradeAndCrossSubdomainEndToEnd()
+    {
+        await StartGuest();
+        await PostForm("/pve/new", [], tokenUrl: "/Lobby");
+        var pair = GetService<InMemoryDatabase>().GetOnGoingOpenChallenges().Single();
+        var wsUri = new UriBuilder(Http.BaseAddress!) { Scheme = "ws", Path = $"/games/{pair.Key}.ws" }.Uri;
+        var httpOrigin = Http.BaseAddress!.GetLeftPart(UriPartial.Authority);
+        var httpsOrigin = new UriBuilder(Http.BaseAddress!) { Scheme = "https" }.Uri.GetLeftPart(UriPartial.Authority);
+        using var deadline = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        var ct = deadline.Token;
+
+        async Task<ClientWebSocket> ConnectAsync(string? origin, string? forwardedProto = null)
+        {
+            var socket = new ClientWebSocket();
+            socket.Options.Cookies = Cookies;
+            if (origin != null)
+            {
+                socket.Options.SetRequestHeader("Origin", origin);
+            }
+            if (!string.IsNullOrWhiteSpace(forwardedProto))
+            {
+                socket.Options.SetRequestHeader("X-Forwarded-Proto", forwardedProto);
+            }
+            try
+            {
+                await socket.ConnectAsync(wsUri, ct);
+                return socket;
+            }
+            catch
+            {
+                socket.Dispose();
+                throw;
+            }
+        }
+
+        using (var singleHop = await ConnectAsync(httpsOrigin, forwardedProto: "https"))
+        {
+            Assert.AreEqual(WebSocketState.Open, singleHop.State);
+            await singleHop.CloseAsync(WebSocketCloseStatus.NormalClosure, "done", ct);
+        }
+
+        using (var multiHop = await ConnectAsync(httpsOrigin, forwardedProto: "https, http"))
+        {
+            Assert.AreEqual(WebSocketState.Open, multiHop.State);
+            await multiHop.CloseAsync(WebSocketCloseStatus.NormalClosure, "done", ct);
+        }
+
+        await Assert.ThrowsExactlyAsync<WebSocketException>(async () =>
+        {
+            using var downgrade = await ConnectAsync(httpOrigin, forwardedProto: "https");
+        });
+
+        await Assert.ThrowsExactlyAsync<WebSocketException>(async () =>
+        {
+            using var crossSubdomain = await ConnectAsync($"https://evil.{Http.BaseAddress!.Host}:{Http.BaseAddress.Port}", forwardedProto: "https");
+        });
+
+        await Assert.ThrowsExactlyAsync<WebSocketException>(async () =>
+        {
+            using var missingOrigin = await ConnectAsync(null, forwardedProto: "https");
+        });
     }
 
 }

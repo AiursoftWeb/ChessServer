@@ -35,10 +35,73 @@ public abstract class ChessController : Controller
         await next();
     }
 
-    protected bool IsSameOriginWebSocket()
+    protected bool IsSameOriginWebSocket() => IsAllowedWebSocketOrigin(Request);
+
+    // NEVER use HostString.FromUriComponent(Uri) here: on .NET 10 it appends explicit :443/:80
+    // for default ports and breaks reverse-proxied same-origin comparisons with 403.
+    // Always compare exact host, normalized default port (443/80), and non-downgradeable scheme / X-Forwarded-Proto.
+    public static bool IsAllowedWebSocketOrigin(HttpRequest request)
     {
-        var origin = Request.Headers.Origin.ToString();
-        return Uri.TryCreate(origin, UriKind.Absolute, out var uri) &&
-               uri.GetLeftPart(UriPartial.Authority).Equals($"{Request.Scheme}://{Request.Host}", StringComparison.OrdinalIgnoreCase);
+        var rawOrigin = request.Headers.Origin.ToString().Trim();
+        if (string.IsNullOrEmpty(rawOrigin) ||
+            !Uri.TryCreate(rawOrigin, UriKind.Absolute, out var originUri))
+        {
+            return false;
+        }
+
+        var originIsHttps = string.Equals(originUri.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase);
+        var originIsHttp = string.Equals(originUri.Scheme, Uri.UriSchemeHttp, StringComparison.OrdinalIgnoreCase);
+        if (!originIsHttps && !originIsHttp)
+        {
+            return false;
+        }
+
+        if (!request.Host.HasValue ||
+            !string.Equals(originUri.Host, request.Host.Host, StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        var requestIsSecure = IsRequestSecure(request);
+        if (originIsHttps != requestIsSecure)
+        {
+            return false;
+        }
+
+        var defaultPort = requestIsSecure ? 443 : 80;
+        var originPort = originUri.IsDefaultPort ? (int?)null : originUri.Port;
+        var requestPort = request.Host.Port is { } port && port != defaultPort ? port : (int?)null;
+        return originPort == requestPort;
+    }
+
+    private static bool IsRequestSecure(HttpRequest request)
+    {
+        if (string.Equals(request.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(request.Scheme, "wss", StringComparison.OrdinalIgnoreCase))
+        {
+            return true;
+        }
+
+        if (request.Headers.TryGetValue("X-Forwarded-Proto", out var forwardedProto))
+        {
+            foreach (var rawValue in forwardedProto)
+            {
+                if (string.IsNullOrWhiteSpace(rawValue))
+                {
+                    continue;
+                }
+
+                foreach (var segment in rawValue.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                {
+                    if (string.Equals(segment, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase) ||
+                        string.Equals(segment, "wss", StringComparison.OrdinalIgnoreCase))
+                    {
+                        return true;
+                    }
+                }
+            }
+        }
+
+        return false;
     }
 }
